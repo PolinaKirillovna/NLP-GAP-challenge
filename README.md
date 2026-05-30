@@ -32,3 +32,6 @@ Based on the 5-fold cross-validation, the model achieves the following multi-cla
 
 *   **CV (Out-of-Fold) Log Loss:** `0.2803`
 *   **GAP Test Log Loss:** `0.2359`
+
+Open the project notebook in Google Colab
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1acpJPFLIPPoYr4mI-5WLhH6H_uLOSL1Q?usp=sharing)
