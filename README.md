@@ -3,6 +3,7 @@
 This project was developed by ITMO University Master's students from group M4145: Polina Derevitskaia and Maria Guseva.
 
 This repository contains the code for resolving gendered ambiguous pronouns (Gendered Pronoun Resolution) on the **GAP** corpus. The task is framed as a three-class classification problem: determine whether a target pronoun refers to candidate **A**, candidate **B**, or **Neither**.
+https://www.kaggle.com/competitions/gendered-pronoun-resolution/overview
 
 ## Key Features
 
@@ -33,5 +34,6 @@ Based on the 5-fold cross-validation, the model achieves the following multi-cla
 *   **CV (Out-of-Fold) Log Loss:** `0.2803`
 *   **GAP Test Log Loss:** `0.2359`
 
-Open the project notebook in Google Colab
+## Open the project notebook in Google Colab
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1acpJPFLIPPoYr4mI-5WLhH6H_uLOSL1Q?usp=sharing)
